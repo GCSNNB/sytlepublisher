@@ -158,7 +158,7 @@ python main.py --polish-help
 
 ## 许可证
 
-MIT License
+Apache-2.0 License
 
 ## 更新日志
 
