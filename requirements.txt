@@ -1,0 +1,9 @@
+# AI SDK
+dashscope>=1.25.0
+openai>=1.0.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 可选依赖（如果使用其他功能）
+requests>=2.32.0
